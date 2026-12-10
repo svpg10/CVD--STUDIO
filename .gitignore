@@ -1,0 +1,41 @@
+# Python environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend dependencies
+node_modules/
+.next/
+dist/
+build/
+coverage/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Generated simulation data
+backend/data/
+**/runs/
+*.npz
+*.pkl
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Built frontend copied into the backend by `npm run build`
+backend/cvdstudio/static/
+frontend/out/
+.playwright-mcp/
