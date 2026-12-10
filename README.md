@@ -17,6 +17,7 @@ Set up a reactor, run a deposition and see how thick the film comes out on every
 - [How the results stay honest](#how-the-results-stay-honest)
 - [Project structure](#project-structure)
 - [Status and limits](#status-and-limits)
+- [License](#license)
 
 ## Why it exists
 
@@ -122,5 +123,9 @@ Built with FastAPI, NumPy, SciPy, Gmsh, meshio, trimesh and cadquery-ocp in the 
 
 - The `poly_si` kinetics use a literature-typical activation energy (about 154 kJ/mol), but the pre-exponential factor A is a calibration default. The `sio2_custom` film is a placeholder. Replace both with your own measured constants under Process → Film chemistry, heater zones & kinetics, or check their sources in the Materials tab.
 - On Windows, pausing and resuming a run does not work yet, because it relies on POSIX signals. Linux, macOS and the Docker image are fine.
+
+## License
+
+The code is under the [MIT License](LICENSE).
 
 Made by Venkat Pranav, Santhosh and Sachin.
