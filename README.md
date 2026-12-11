@@ -6,7 +6,9 @@ Set up a reactor, run a deposition and see how thick the film comes out on every
 
 > **Not 3-D CFD.** The solver is a reduced-order, axisymmetric model: 2-D r–z thermal FEM, 1-D compressible annular flow, diffusion and reaction in each wafer gap, and plug-flow species transport in the annulus. The app says so wherever results appear (viewport label, legends, report). The equations, assumptions and where each constant comes from are in [PHYSICS.md](PHYSICS.md).
 
-![CVD Studio showing a finished run](docs/screenshot.png)
+![CVD Studio design concept: reactor view, process controls and result charts](docs/cvd-studio.png)
+
+_Design concept of the interface. The running app draws its views from real solver results, so details differ._
 
 ## Contents
 
